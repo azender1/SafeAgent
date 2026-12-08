@@ -2,6 +2,8 @@
 [![Mycelium Provider](https://img.shields.io/badge/Mycelium-Provider-4a90e2)](https://github.com/giskard09/argentum-core/blob/main/docs/mycelium-provider-protocol.md)
 <!-- mcp-name: io.github.azender1/safeagent -->
 
+Featured on Alpaca Learn: [Eighteen Years Later: Building a Trading Bot with Safety Guardrails on Alpaca](https://alpaca.markets/learn/eighteen-years-later-building-a-trading-bot-with-safety-guardrails-on-alpaca)
+
 `POST /claim` · [safeagent-production.up.railway.app](https://safeagent-production.up.railway.app)  
 Dashboard: [safeagent-dashboard-2.vercel.app](https://safeagent-dashboard-2.vercel.app)
 
